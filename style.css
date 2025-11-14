@@ -1,0 +1,57 @@
+@font-face {
+  font-family: myAFont;
+  src: url(./infra/InfraBlack.otf);
+}
+body{
+    padding: 0px 80px;
+    background-color: #0A001A;
+    color:white;
+    font-family: 'Infra', sans-serif;
+    
+}
+.box1{
+    width:200px;
+    height: 200px;
+    position: absolute;
+    background-color: rgba(255, 0, 127, 0.2);
+    left:0;
+    filter: blur(100px);
+    border-radius: 50%;
+}
+.box{
+    width: 600px;
+    position: absolute;
+    height: 585px;
+    background-color: rgba(255, 0, 127, 0.2); /* 20% opacity */
+    filter: blur(100px); /* set your blur value */
+    border-radius: 50%;
+}
+header{
+    padding: 30px 0px;
+}
+li,a{
+    font-size: 16;
+    
+    line-height: 120%;
+    font-family: myAFont;
+    
+}
+button{
+    font-family: 'Infra', sans-serif;
+    font-weight: 600;
+    line-height: 120%;
+}
+h3{
+    font-weight: bold;
+    font-family: 'Infra', sans-serif;
+    font-size:62px;
+    line-height: 120%;
+
+}
+h4{
+    font-weight: 500;
+    
+    font-family: 'Infra', sans-serif;
+    font-size:38px;
+    line-height: 120%;  
+}
